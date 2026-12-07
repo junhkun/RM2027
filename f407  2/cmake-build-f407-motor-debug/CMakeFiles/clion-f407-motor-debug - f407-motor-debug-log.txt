@@ -1,0 +1,4 @@
+"E:\CLion\CLion 2026.2.2\bin\cmake\win\x64\bin\cmake.exe" -DCMAKE_BUILD_TYPE=Debug --preset f407-motor-debug -S "E:\stm project\f407  2" -B "E:\stm project\f407  2\cmake-build-f407-motor-debug"
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: E:/stm project/f407  2/cmake-build-f407-motor-debug

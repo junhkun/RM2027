@@ -1,0 +1,16 @@
+# ninja log v7
+12	77	8182675846040232	CMakeFiles/F407MotorTriangle.dir/Core/Startup/startup_stm32f407ighx.s.obj	e17933b2f6a15d3b
+19	174	8182679534544697	CMakeFiles/F407MotorTriangle.dir/Core/Src/stm32f4xx_it.c.obj	15799cf97a9a8b27
+16	183	8182679534514305	CMakeFiles/F407MotorTriangle.dir/Core/Src/system_stm32f4xx.c.obj	1c14757863ed9ea8
+26	199	8182679534615919	CMakeFiles/F407MotorTriangle.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj	5c25f83b666d0cf9
+8	165	8182685075491286	CMakeFiles/F407MotorTriangle.dir/Core/Src/motor_triangle.c.obj	c1fb966d368391c8
+1	158	8182685075427924	CMakeFiles/F407MotorTriangle.dir/Core/Src/main.c.obj	b8acfa7a3b2b3d38
+35	206	8182679534707848	CMakeFiles/F407MotorTriangle.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj	d457ec25e9931b8c
+39	213	8182679534739216	CMakeFiles/F407MotorTriangle.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj	61ac734b111761b0
+23	185	8182679534580219	CMakeFiles/F407MotorTriangle.dir/Core/DJI_motor/dji_motor.c.obj	778aadab3723751a
+45	209	8182679534803978	CMakeFiles/F407MotorTriangle.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c.obj	8492354a24b1161
+42	218	8182679534771651	CMakeFiles/F407MotorTriangle.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj	a62b677819a1d21e
+30	240	8182679534647845	CMakeFiles/F407MotorTriangle.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_can.c.obj	d56ab44b9341a2e3
+165	290	8182685077066913	F407MotorTriangle.elf	cdc867ba98e2b023
+10	2387	8182677573743437	CMakeFiles/flash	b52244f013c2cd6d
+10	2387	8182677573743437	E:/stm project/f407  2/cmake-build-f407-motor-debug/CMakeFiles/flash	b52244f013c2cd6d

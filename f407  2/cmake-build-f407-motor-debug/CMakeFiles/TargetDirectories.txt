@@ -1,0 +1,4 @@
+E:/stm project/f407  2/cmake-build-f407-motor-debug/CMakeFiles/F407MotorTriangle.dir
+E:/stm project/f407  2/cmake-build-f407-motor-debug/CMakeFiles/flash.dir
+E:/stm project/f407  2/cmake-build-f407-motor-debug/CMakeFiles/edit_cache.dir
+E:/stm project/f407  2/cmake-build-f407-motor-debug/CMakeFiles/rebuild_cache.dir

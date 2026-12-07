@@ -1,0 +1,19 @@
+{
+  "version": 3,
+  "configurePresets": [
+    {
+      "name": "f407-motor-debug",
+      "displayName": "STM32F407 motor triangle (Debug)",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/cmake-build-f407-motor-debug",
+      "toolchainFile": "${sourceDir}/cmake/arm-none-eabi.cmake",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "CMAKE_MAKE_PROGRAM": "E:/CLion/CLion 2026.2.2/bin/ninja/win/x64/ninja.exe"
+      }
+    }
+  ],
+  "buildPresets": [
+    { "name": "f407-motor-debug", "configurePreset": "f407-motor-debug" }
+  ]
+}

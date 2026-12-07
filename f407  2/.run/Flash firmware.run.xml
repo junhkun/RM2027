@@ -1,0 +1,9 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Flash firmware" type="CMakeRunConfiguration" factoryName="Application">
+    <option name="TARGET_NAME" value="flash" />
+    <option name="PROJECT_NAME" value="F407MotorTriangle" />
+    <method v="2">
+      <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+    </method>
+  </configuration>
+</component>

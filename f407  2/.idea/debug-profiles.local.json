@@ -1,0 +1,15 @@
+{
+  "debug-profiles": [
+    {
+      "id": "b47fa5ad-c370-4a71-b8eb-3c6ba551035d",
+      "type": "stlink",
+      "name": "ST-LINK",
+      "server": {
+        "stLinkFrequencyKHz": 8000
+      },
+      "gdb": {
+        "persistentSession": false
+      }
+    }
+  ]
+}
