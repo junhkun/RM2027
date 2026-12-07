@@ -1,0 +1,19 @@
+{
+  "version": 3,
+  "configurePresets": [
+    {
+      "name": "cboard-debug",
+      "displayName": "RoboMaster C board (Debug)",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/cmake-build-cboard-debug",
+      "toolchainFile": "${sourceDir}/cmake/arm-none-eabi.cmake",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "CMAKE_MAKE_PROGRAM": "E:/CLion/CLion 2026.2.2/bin/ninja/win/x64/ninja.exe"
+      }
+    }
+  ],
+  "buildPresets": [
+    { "name": "cboard-debug", "configurePreset": "cboard-debug" }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"E:/stm project/F407_Remote/cmake-build-cboard-debug/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
